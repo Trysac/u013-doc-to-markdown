@@ -1,7 +1,6 @@
 # doc-to-markdown
 
-[![PyPI version](https://img.shields.io/pypi/v/trysac-doc-to-markdown)](https://pypi.org/project/trysac-doc-to-markdown/)
-[![License: MIT](https://img.shields.io/pypi/l/trysac-doc-to-markdown)](LICENSE)
+[![License: MIT](https://img.shields.io/badge/license-MIT-blue.svg)](LICENSE)
 [![CI](https://github.com/Trysac/u013-doc-to-markdown/actions/workflows/ci.yml/badge.svg)](https://github.com/Trysac/u013-doc-to-markdown/actions/workflows/ci.yml)
 
 Convert HTML and DOCX into safe, structure-preserving Markdown with headings, lists, tables and links, bounded against zip bombs, XML entities and script URLs
@@ -12,10 +11,12 @@ RAG pipelines need clean Markdown, but HTML pages carry navigation, hidden text 
 
 ## Install
 
+Not published to PyPI yet. Install it from GitHub:
+
 ```sh
-pip install trysac-doc-to-markdown
+pip install "git+https://github.com/Trysac/u013-doc-to-markdown"
 # or
-uv add trysac-doc-to-markdown
+uv add "git+https://github.com/Trysac/u013-doc-to-markdown"
 ```
 
 Requires Python 3.10 or newer. No runtime dependencies.
