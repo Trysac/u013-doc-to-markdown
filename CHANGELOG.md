@@ -7,6 +7,10 @@ adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
 ## [Unreleased]
 
+### Changed
+
+- README states up front that PDF is not converted and how to combine a PDF extractor.
+
 ### Added
 
 - Add HTML and DOCX to Markdown conversion with safety limits and a CLI.

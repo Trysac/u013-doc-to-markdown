@@ -5,6 +5,8 @@
 
 Convert HTML and DOCX into safe, structure-preserving Markdown with headings, lists, tables and links, bounded against zip bombs, XML entities and script URLs
 
+PDF is not converted (nor PPTX, XLSX or scanned images): `convert` raises `unsupported` for those extensions. For PDF, extract the text with a PDF library of your choice before your pipeline, or pass that library's HTML output to `html_to_markdown`.
+
 ## Problem
 
 RAG pipelines need clean Markdown, but HTML pages carry navigation, hidden text and scripts, and Word files hide their structure in XML. Naive converters lose headings and tables, pass javascript: links through, or expand zip bombs and XML entities. This library converts HTML and DOCX using only the Python standard library, under explicit size and depth limits, into Markdown that follows a written output contract.
